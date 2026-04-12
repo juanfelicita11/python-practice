@@ -1,0 +1,1 @@
+# Take a sentence, print it uppercase, lowercase, reversed, word count, and character count (no spaces)
